@@ -9,7 +9,7 @@ class ChiTietKhoanChiActivity : AppCompatActivity() {
     private lateinit var binding: ActivityChitietkhoanchiBinding
 
     override fun onCreate(savedInstanceState: Bundle?) {
-xvzvzvzzzzzzzzzzzzzzz
+xvzvzvzzzzzzzzzzzzzzzewfewfefw
         binding = ActivityChitietkhoanchiBinding.inflate(layoutInflater)
 
         setContentView(binding.root)
